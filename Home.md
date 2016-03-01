@@ -7,3 +7,10 @@
 * 940px
 * 1180px
 * 1420px
+
+Тестировалось для следующих браузеров
+* Goole Chrome 48.0
+* Internet Explorer 11.0
+* Edge 25.1
+* Opera 35.0
+* FireFox 44.0
